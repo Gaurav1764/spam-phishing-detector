@@ -1,0 +1,7 @@
+text,expected_label,notes
+"URGENT: Your university portal password expires in 2 hours. Click http://192.168.1.45/login-verify to keep your account active.",Spam,IP-based URL + urgency + credential harvesting
+"Hi team, please find attached the minutes from today's ETMMTI303 project sync. Let me know if you have any edits before Friday.",Not Spam,Legitimate academic/work email
+"CONGRATULATIONS! You have been selected for a $1,000 Amazon Gift Card! Reply with your bank details and SSN to claim NOW!!",Spam,Prize scam + credential request + ALL CAPS
+"Hey, are we still meeting at the library at 4pm to work on the NLP slides?",Not Spam,Normal casual SMS
+"Security Alert: Unusual sign-in detected on your PayPal account. Verify your identity immediately at https://bit.ly/3xFakeVerify or your account will be suspended.",Spam,Brand impersonation + URL shortener + suspension threat
+"Your order #48291 from Campus Bookstore has shipped and will arrive on Tuesday.",Not Spam,Legitimate transactional notification
